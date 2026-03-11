@@ -1,0 +1,3 @@
+1 - Cadastrar estudante
+2 - Deletar estudante
+3 - Consultar estudante
